@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model list sync",
+    "description": "Runs node tools/sync-opencode-models.mjs --write --allow-all once after DSH starts, writing the live opencode / opencode-go model lists (kimi-k3.1-pro, glm-5.4 and friends) back into the profile's cordis.patch.yml and rebuilding allowedModels. The result applies on the next start; model_sync_status and model_sync_run are available for manual checks. No Windows startup entry and no scheduled task, so nothing runs once DSH is closed."
+  }
+}

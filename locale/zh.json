@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "模型清单同步",
+    "description": "DSH 每次启动后自动执行一次 node tools/sync-opencode-models.mjs --write --allow-all，把 opencode 与 opencode-go 两个 provider 的实时模型清单（含 kimi-k3.1-pro、glm-5.4 等）写回 profile 的 cordis.patch.yml，并重建 allowedModels。同步结果下次启动生效；同时提供 model_sync_status、model_sync_run 两个手工工具。不写开机自启、不建计划任务，DSH 一关就什么都不跑。"
+  }
+}

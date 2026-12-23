@@ -1,0 +1,9 @@
+# dsh-model-sync bundle patch.
+#
+# 唯一职责：DSH 一启动，就跑一次 opencode 模型清单同步
+#   node tools/sync-opencode-models.mjs --write --allow-all
+# 把 profile 的 cordis.patch.yml 里的 models / allowedModels 刷新成实时清单。
+# 不写 Windows 启动项、不建计划任务；DSH 关掉就没有任何东西在跑。
+- insert:
+    - id: model-sync
+      name: 'dsh-model-sync'
