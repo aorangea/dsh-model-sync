@@ -1,6 +1,6 @@
 {
   "name": "dsh-model-sync",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Refresh the opencode and opencode-go model lists in a DSH profile on startup.",
   "exports": {
